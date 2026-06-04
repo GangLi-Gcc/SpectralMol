@@ -1,0 +1,21 @@
+{
+  "data_dir": "/home/jiuzhangit/experiments/fbst_vae/data_full_v2",
+  "output_dir": "/home/jiuzhangit/experiments/fbst_vae/experiments_v2",
+  "run_name": "E1_v2_full",
+  "vocab_size": 5000,
+  "latent_dim": 128,
+  "hidden_dim": 450,
+  "epochs": 50,
+  "batch_size": 32,
+  "lr": 0.001,
+  "seed": 42,
+  "kl_max": 0.01,
+  "kl_warmup": 10,
+  "mmd_weight": 1.0,
+  "prop_weight": 0.5,
+  "cond_dropout": 0.1,
+  "no_cond": false,
+  "no_mmd": false,
+  "num_workers": 4,
+  "sanity": false
+}

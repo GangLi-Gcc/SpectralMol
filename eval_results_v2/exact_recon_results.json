@@ -1,0 +1,54 @@
+{
+  "method": "Fiedler-BFS v2",
+  "n_seeds": 5,
+  "n_mols_per_seed": 1000,
+  "exact_recon_mean": 0.8618,
+  "exact_recon_std": 0.0113,
+  "per_seed": [
+    {
+      "seed": 0,
+      "n_sample": 1000,
+      "n_fail_decomp": 0,
+      "n_fail_assem": 129,
+      "n_exact_match": 871,
+      "exact_recon_rate": 0.871,
+      "mean_frags": 2.344
+    },
+    {
+      "seed": 1,
+      "n_sample": 1000,
+      "n_fail_decomp": 0,
+      "n_fail_assem": 130,
+      "n_exact_match": 870,
+      "exact_recon_rate": 0.87,
+      "mean_frags": 2.337
+    },
+    {
+      "seed": 2,
+      "n_sample": 1000,
+      "n_fail_decomp": 0,
+      "n_fail_assem": 128,
+      "n_exact_match": 872,
+      "exact_recon_rate": 0.872,
+      "mean_frags": 2.293
+    },
+    {
+      "seed": 3,
+      "n_sample": 1000,
+      "n_fail_decomp": 0,
+      "n_fail_assem": 153,
+      "n_exact_match": 847,
+      "exact_recon_rate": 0.847,
+      "mean_frags": 2.375
+    },
+    {
+      "seed": 4,
+      "n_sample": 1000,
+      "n_fail_decomp": 0,
+      "n_fail_assem": 151,
+      "n_exact_match": 849,
+      "exact_recon_rate": 0.849,
+      "mean_frags": 2.401
+    }
+  ]
+}

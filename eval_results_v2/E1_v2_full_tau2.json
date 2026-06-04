@@ -1,0 +1,62 @@
+{
+  "run_name": "E1_v2_full_tau2.0",
+  "n_samples": 10000,
+  "temperature": 2.0,
+  "benchmark": {
+    "validity": 1.0,
+    "n_valid": 10000,
+    "n_total": 10000,
+    "uniqueness_1k": 0.834,
+    "uniqueness_10k": 0.424,
+    "uniqueness_all": 0.424,
+    "novelty": 0.9984,
+    "int_diversity": 0.8904618303289453,
+    "properties": {
+      "qed": {
+        "mean": 0.6309660599339423,
+        "std": 0.10729389965239752,
+        "median": 0.6491227671688883
+      },
+      "logp": {
+        "mean": 1.458501204,
+        "std": 1.0206980977508828,
+        "median": 1.5544
+      },
+      "sa": {
+        "mean": 2.7705206122957136,
+        "std": 0.8824232895447824,
+        "median": 2.7102405992021836
+      },
+      "mw": {
+        "mean": 163.48634660570994,
+        "std": 44.692492031855885,
+        "median": 164.07115356
+      },
+      "lipinski_ratio": 0.9982
+    },
+    "fcd": 13.59370481652882,
+    "nn_sim_mean": 0.38714785435881877,
+    "nn_sim_median": 0.3900372054568003,
+    "nn_sim_p90": 0.5
+  },
+  "conditional": {
+    "validity": 1.0,
+    "n_valid": 1000,
+    "hit_rates": {
+      "qed": 0.174,
+      "logp": 0.314
+    },
+    "targets": {
+      "qed": 0.9,
+      "logp": 2.0
+    }
+  },
+  "optimization": {
+    "n_optimized": 500,
+    "n_valid": 500,
+    "validity": 1.0,
+    "high_qed_rate": 0.024,
+    "good_logp_rate": 0.888,
+    "pareto_hit_rate": 0.022
+  }
+}

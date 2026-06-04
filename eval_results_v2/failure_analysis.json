@@ -1,0 +1,22 @@
+{
+  "success_by_topo": {
+    "fused": 941,
+    "bridged": 607,
+    "simple_ring": 166,
+    "acyclic": 7,
+    "spiro": 27
+  },
+  "fail_by_topo": {
+    "fused": 126,
+    "bridged": 108,
+    "spiro": 6,
+    "simple_ring": 10,
+    "acyclic": 1
+  },
+  "fail_reasons": {
+    "stereo_loss": 249,
+    "ring_open": 0,
+    "valence": 2,
+    "other": 0
+  }
+}
