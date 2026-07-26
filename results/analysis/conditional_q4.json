@@ -1,0 +1,68 @@
+{
+  "checkpoint": "q2_exp/Q2_fiedler/best_model.pt",
+  "tau": 1.0,
+  "n": 1000,
+  "targets": [
+    {
+      "prop": "qed",
+      "target": 0.7,
+      "cond_hit": 0.575,
+      "uncond_hit": 0.612,
+      "cond_mae": 0.12879579901280644,
+      "uncond_mae": 0.1170483431762807,
+      "cond_mean": 0.5932838736648561,
+      "uncond_mean": 0.6035546079890893,
+      "shift_toward_target": -0.0102707343242332,
+      "ks_cond_vs_uncond": 0.067,
+      "n_cond_valid": 1000,
+      "n_uncond_valid": 1000
+    },
+    {
+      "prop": "qed",
+      "target": 0.9,
+      "cond_hit": 0.125,
+      "uncond_hit": 0.125,
+      "cond_mae": 0.3002868359412031,
+      "uncond_mae": 0.2965764022840868,
+      "cond_mean": 0.5999206739123663,
+      "uncond_mean": 0.6035546079890893,
+      "shift_toward_target": -0.0036339340767230777,
+      "ks_cond_vs_uncond": 0.034,
+      "n_cond_valid": 1000,
+      "n_uncond_valid": 1000
+    },
+    {
+      "prop": "logp",
+      "target": 2.0,
+      "cond_hit": 0.304,
+      "uncond_hit": 0.326,
+      "cond_mae": 0.9442568800000002,
+      "uncond_mae": 0.9343827000000002,
+      "cond_mean": 1.3269587600000001,
+      "uncond_mean": 1.3827187,
+      "shift_toward_target": -0.05575993999999995,
+      "ks_cond_vs_uncond": 0.05,
+      "n_cond_valid": 1000,
+      "n_uncond_valid": 1000
+    },
+    {
+      "prop": "logp",
+      "target": 4.0,
+      "cond_hit": 0.034,
+      "uncond_hit": 0.034,
+      "cond_mae": 2.69302967,
+      "uncond_mae": 2.6350459,
+      "cond_mean": 1.3126635700000002,
+      "uncond_mean": 1.3827187,
+      "shift_toward_target": -0.07005512999999985,
+      "ks_cond_vs_uncond": 0.037,
+      "n_cond_valid": 1000,
+      "n_uncond_valid": 1000
+    },
+    {
+      "prop": "sa",
+      "target": 3.0,
+      "skip": "no scorer"
+    }
+  ]
+}

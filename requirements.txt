@@ -1,0 +1,10 @@
+# Core
+torch>=1.12
+numpy>=1.21
+scipy>=1.7
+
+# Cheminformatics
+rdkit>=2023.03
+
+# FCD metric (Frechet ChemNet Distance) — optional, needed only for eval_spectral.py / metrics.py FCD
+fcd>=1.1

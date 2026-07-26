@@ -1,6 +1,6 @@
 """
 SpectralMol Full Evaluation
-Runs all metrics for TKDE paper results table:
+Runs all metrics for the results table:
 - Unconditional generation (Validity, Uniqueness, Novelty, FCD, QED, LogP, SA)
 - Property-conditioned generation (target QED=0.9, logP=2.0)
 - Property prediction accuracy (MAE vs. ground truth)

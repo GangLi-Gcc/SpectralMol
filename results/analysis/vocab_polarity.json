@@ -1,0 +1,24 @@
+{
+  "n_unique_fragments": 59162,
+  "full_set_mean_logp": 0.9567273204083703,
+  "frequency_ranked_top5000": {
+    "mean_logp": 0.963533006,
+    "mean_hetero_frac": 0.26163790477496357,
+    "mean_size": 9.1052,
+    "n": 5000
+  },
+  "qed_weighted_top5000": {
+    "mean_logp": 0.963533006,
+    "mean_hetero_frac": 0.26163790477496357,
+    "mean_size": 9.1052,
+    "n": 5000
+  },
+  "logp_balanced_top5000": {
+    "mean_logp": 0.691177988,
+    "mean_hetero_frac": 0.27823156162464985,
+    "mean_size": 8.8936,
+    "n": 5000
+  },
+  "top50_frequent_mean_logp": 0.7807983999999999,
+  "top50_frequent_mean_hetero": 0.14701587301587302
+}

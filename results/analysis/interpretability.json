@@ -1,0 +1,26 @@
+{
+  "n_molecules": 3000,
+  "cut_bond_chemistry": {
+    "fiedler": {
+      "pct_acyclic": 0.6985066215835447,
+      "pct_rotatable": 0.6846999154691462,
+      "pct_inring": 0.30149337841645535,
+      "n_cut_bonds": 3549
+    },
+    "random": {
+      "pct_acyclic": 0.4040574809805579,
+      "pct_rotatable": 0.22400676246830092,
+      "pct_inring": 0.5959425190194421,
+      "n_cut_bonds": 3549
+    }
+  },
+  "brics_agreement": {
+    "precision_fiedler_in_brics": 0.5373344604113834,
+    "recall_brics_in_fiedler": 0.14512937595129377
+  },
+  "fragment_interpretability": {
+    "n_fragments": 7061,
+    "pct_with_ring_system": 0.8494547514516357,
+    "pct_with_functional_group": 0.8800453193598641
+  }
+}

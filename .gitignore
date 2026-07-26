@@ -1,69 +1,27 @@
-# ── Python ────────────────────────────────────────────────────
+# Python
 __pycache__/
 *.py[cod]
 *.egg-info/
+.ipynb_checkpoints/
 
-# ── PyTorch checkpoints（大文件，不上传）─────────────────────
+# Data & checkpoints (too large / regenerate locally)
+data/
+data_*/
 *.pt
 *.pth
 *.ckpt
-experiments_v2/
-experiments/
-output_*/
-exp_*/
+*.pkl
+*.npy
+*.smi
 
-# ── 预处理缓存数据（可重新生成）─────────────────────────────
-data_full_v2/
-data_full/
-data_v2_sanity/
+# Preprocessed corpora
+zinc_*.txt
 
-# ── 日志 ─────────────────────────────────────────────────────
-*.log
+# Logs
 logs/
-logs_v2/
+*.log
 
-# ── 论文相关（全部不上传）────────────────────────────────────
-paper/
-SpectralMol_TKDE_full.tex
-
-# ── 评审/审计文件 ─────────────────────────────────────────────
-rebuttal/
-review-stage/
-AUTO_REVIEW.md
-REVIEW_STATE.json
-PAPER_CLAIM_AUDIT.*
-CITATION_AUDIT.*
-
-# ── 旧版 / 废弃文件 ──────────────────────────────────────────
-FBST_VAE_算法核心记录.md
-compare_decomposition.py
-run_experiments.sh
-bfs_vae_full.py
-fiedler_bfs_tree_vae.py
-data_preprocessing.py
-eval.py
-train.py
-analyze_and_fcd_single.py
-compute_fcd_fixed.py
-compute_fcd_and_qed_analysis.py
-extract_citations.py
-merge.py
-
-# ── 中间分析文件 ─────────────────────────────────────────────
-fcd_qed_results.json
-qed_analysis.json
-decomp_comparison.log
-decomp_comparison_results.json
-
-# ── 生成的 SMILES 文件（太大）────────────────────────────────
-eval_results_v2/generated_*.txt
-
-# ── 原始 ZINC 数据（请自行下载）─────────────────────────────
-data/zinc_train.txt
-data/zinc_val.txt
-
-# ── OS / IDE ──────────────────────────────────────────────────
+# OS / editor
 .DS_Store
-Thumbs.db
 .vscode/
 .idea/

@@ -1,0 +1,10 @@
+{
+  "n_val": 24445,
+  "n_fail": 10,
+  "n_multi_frag": 22402,
+  "fcd_original_val_vs_train": 0.18938599590904914,
+  "fcd_reassembled_val_vs_train": 0.1986282295680155,
+  "delta_fcd_decomp_assembly": 0.00924223365896637,
+  "fcd_generated_v2_tau1": 14.41,
+  "generative_contribution": 14.211371770431985
+}

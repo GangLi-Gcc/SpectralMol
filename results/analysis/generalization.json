@@ -1,0 +1,315 @@
+[
+  {
+    "dataset": "ZINC-250K (test)",
+    "n": 5000,
+    "heavy_atom_stats": {
+      "mean": 23.1012,
+      "min": 8,
+      "max": 37,
+      "median": 23.0
+    },
+    "methods": {
+      "fiedler": {
+        "coverage": 1.0,
+        "exact_recon": 0.9994,
+        "mean_frags_per_mol": 2.348,
+        "mean_frag_size": 9.838671209540035,
+        "coverage_by_topology": {
+          "simple_ring": 1.0,
+          "fused": 1.0,
+          "polycyclic": 1.0,
+          "spiro": 1.0,
+          "bridged": 1.0,
+          "acyclic": 1.0
+        },
+        "n_valid": 5000
+      },
+      "brics": {
+        "coverage": 1.0,
+        "exact_recon": 1.0,
+        "mean_frags_per_mol": 5.3534,
+        "mean_frag_size": 4.315238913587627,
+        "coverage_by_topology": {
+          "simple_ring": 1.0,
+          "fused": 1.0,
+          "polycyclic": 1.0,
+          "spiro": 1.0,
+          "bridged": 1.0,
+          "acyclic": 1.0
+        },
+        "n_valid": 5000
+      },
+      "jt": {
+        "coverage": 1.0,
+        "exact_recon": 1.0,
+        "mean_frags_per_mol": 9.3326,
+        "mean_frag_size": 2.4753230610976575,
+        "coverage_by_topology": {
+          "simple_ring": 1.0,
+          "fused": 1.0,
+          "polycyclic": 1.0,
+          "spiro": 1.0,
+          "bridged": 1.0,
+          "acyclic": 1.0
+        },
+        "n_valid": 5000
+      }
+    },
+    "topology": {
+      "simple_ring": 437,
+      "fused": 1597,
+      "polycyclic": 2787,
+      "spiro": 79,
+      "bridged": 68,
+      "acyclic": 32
+    }
+  },
+  {
+    "dataset": "QM9",
+    "n": 5000,
+    "heavy_atom_stats": {
+      "mean": 8.0974,
+      "min": 3,
+      "max": 9,
+      "median": 8.0
+    },
+    "methods": {
+      "fiedler": {
+        "coverage": 1.0,
+        "exact_recon": 1.0,
+        "mean_frags_per_mol": 1.0,
+        "mean_frag_size": 8.0974,
+        "coverage_by_topology": {
+          "simple_ring": 1.0,
+          "fused": 1.0,
+          "acyclic": 1.0,
+          "polycyclic": 1.0,
+          "bridged": 1.0,
+          "spiro": 1.0
+        },
+        "n_valid": 5000
+      },
+      "brics": {
+        "coverage": 1.0,
+        "exact_recon": 1.0,
+        "mean_frags_per_mol": 1.4084,
+        "mean_frag_size": 5.749360976995172,
+        "coverage_by_topology": {
+          "simple_ring": 1.0,
+          "fused": 1.0,
+          "acyclic": 1.0,
+          "polycyclic": 1.0,
+          "bridged": 1.0,
+          "spiro": 1.0
+        },
+        "n_valid": 5000
+      },
+      "jt": {
+        "coverage": 1.0,
+        "exact_recon": 1.0,
+        "mean_frags_per_mol": 3.3748,
+        "mean_frag_size": 2.399371814626052,
+        "coverage_by_topology": {
+          "simple_ring": 1.0,
+          "fused": 1.0,
+          "acyclic": 1.0,
+          "polycyclic": 1.0,
+          "bridged": 1.0,
+          "spiro": 1.0
+        },
+        "n_valid": 5000
+      }
+    },
+    "topology": {
+      "simple_ring": 2543,
+      "fused": 1118,
+      "acyclic": 687,
+      "polycyclic": 182,
+      "bridged": 314,
+      "spiro": 156
+    }
+  },
+  {
+    "dataset": "MOSES (ChEMBL)",
+    "n": 5000,
+    "heavy_atom_stats": {
+      "mean": 21.6988,
+      "min": 13,
+      "max": 26,
+      "median": 22.0
+    },
+    "methods": {
+      "fiedler": {
+        "coverage": 1.0,
+        "exact_recon": 0.9994,
+        "mean_frags_per_mol": 2.1052,
+        "mean_frag_size": 10.307239217176516,
+        "coverage_by_topology": {
+          "polycyclic": 1.0,
+          "fused": 1.0,
+          "simple_ring": 1.0,
+          "bridged": 1.0,
+          "spiro": 1.0,
+          "acyclic": 1.0
+        },
+        "n_valid": 5000
+      },
+      "brics": {
+        "coverage": 1.0,
+        "exact_recon": 1.0,
+        "mean_frags_per_mol": 5.3844,
+        "mean_frag_size": 4.029938340390759,
+        "coverage_by_topology": {
+          "polycyclic": 1.0,
+          "fused": 1.0,
+          "simple_ring": 1.0,
+          "bridged": 1.0,
+          "spiro": 1.0,
+          "acyclic": 1.0
+        },
+        "n_valid": 5000
+      },
+      "jt": {
+        "coverage": 1.0,
+        "exact_recon": 1.0,
+        "mean_frags_per_mol": 8.7492,
+        "mean_frag_size": 2.480089608192749,
+        "coverage_by_topology": {
+          "polycyclic": 1.0,
+          "fused": 1.0,
+          "simple_ring": 1.0,
+          "bridged": 1.0,
+          "spiro": 1.0,
+          "acyclic": 1.0
+        },
+        "n_valid": 5000
+      }
+    },
+    "topology": {
+      "polycyclic": 2953,
+      "fused": 1624,
+      "simple_ring": 339,
+      "bridged": 32,
+      "spiro": 49,
+      "acyclic": 3
+    }
+  },
+  {
+    "dataset": "ChEMBL-large (>=25 heavy)",
+    "n": 5000,
+    "heavy_atom_stats": {
+      "mean": 25.168,
+      "min": 25,
+      "max": 26,
+      "median": 25.0
+    },
+    "methods": {
+      "fiedler": {
+        "coverage": 1.0,
+        "exact_recon": 1.0,
+        "mean_frags_per_mol": 2.5424,
+        "mean_frag_size": 9.899307740717433,
+        "coverage_by_topology": {
+          "fused": 1.0,
+          "polycyclic": 1.0,
+          "bridged": 1.0,
+          "spiro": 1.0,
+          "simple_ring": 1.0
+        },
+        "n_valid": 5000
+      },
+      "brics": {
+        "coverage": 1.0,
+        "exact_recon": 1.0,
+        "mean_frags_per_mol": 6.1166,
+        "mean_frag_size": 4.1147042474577376,
+        "coverage_by_topology": {
+          "fused": 1.0,
+          "polycyclic": 1.0,
+          "bridged": 1.0,
+          "spiro": 1.0,
+          "simple_ring": 1.0
+        },
+        "n_valid": 5000
+      },
+      "jt": {
+        "coverage": 1.0,
+        "exact_recon": 1.0,
+        "mean_frags_per_mol": 8.8714,
+        "mean_frag_size": 2.8369817616159794,
+        "coverage_by_topology": {
+          "fused": 1.0,
+          "polycyclic": 1.0,
+          "bridged": 1.0,
+          "spiro": 1.0,
+          "simple_ring": 1.0
+        },
+        "n_valid": 5000
+      }
+    },
+    "topology": {
+      "fused": 2301,
+      "polycyclic": 2552,
+      "bridged": 41,
+      "spiro": 100,
+      "simple_ring": 6
+    }
+  },
+  {
+    "dataset": "ChEMBL-polycyclic (>=4 rings)",
+    "n": 5000,
+    "heavy_atom_stats": {
+      "mean": 23.7344,
+      "min": 16,
+      "max": 26,
+      "median": 24.0
+    },
+    "methods": {
+      "fiedler": {
+        "coverage": 1.0,
+        "exact_recon": 0.9994,
+        "mean_frags_per_mol": 2.2126,
+        "mean_frag_size": 10.726927596492814,
+        "coverage_by_topology": {
+          "polycyclic": 1.0,
+          "fused": 1.0,
+          "spiro": 1.0,
+          "bridged": 1.0
+        },
+        "n_valid": 5000
+      },
+      "brics": {
+        "coverage": 1.0,
+        "exact_recon": 1.0,
+        "mean_frags_per_mol": 4.6548,
+        "mean_frag_size": 5.098908653433015,
+        "coverage_by_topology": {
+          "polycyclic": 1.0,
+          "fused": 1.0,
+          "spiro": 1.0,
+          "bridged": 1.0
+        },
+        "n_valid": 5000
+      },
+      "jt": {
+        "coverage": 1.0,
+        "exact_recon": 1.0,
+        "mean_frags_per_mol": 6.0066,
+        "mean_frag_size": 3.9513868078447043,
+        "coverage_by_topology": {
+          "polycyclic": 1.0,
+          "fused": 1.0,
+          "spiro": 1.0,
+          "bridged": 1.0
+        },
+        "n_valid": 5000
+      }
+    },
+    "topology": {
+      "polycyclic": 824,
+      "fused": 3754,
+      "spiro": 201,
+      "bridged": 221
+    }
+  }
+]

@@ -1,0 +1,57 @@
+{
+  "n_input": 249456,
+  "n_valid": 249456,
+  "total_coverage": 1.0,
+  "total_molecules": 249456,
+  "total_success": 249456,
+  "coverage_by_topology": {
+    "fused": {
+      "n": 78058,
+      "success": 78058,
+      "rate": 1.0
+    },
+    "simple_ring": {
+      "n": 20544,
+      "success": 20544,
+      "rate": 1.0
+    },
+    "polycyclic": {
+      "n": 141604,
+      "success": 141604,
+      "rate": 1.0
+    },
+    "bridged": {
+      "n": 3374,
+      "success": 3374,
+      "rate": 1.0
+    },
+    "acyclic": {
+      "n": 1109,
+      "success": 1109,
+      "rate": 1.0
+    },
+    "spiro": {
+      "n": 4767,
+      "success": 4767,
+      "rate": 1.0
+    }
+  },
+  "vocab_stats": {
+    "total_unique_fragments": 168646,
+    "vocab_size_after_trunc": 5000,
+    "coverage_in_vocab": 0.3749738374912579,
+    "unk_rate": 0.6250261625087421,
+    "frag_size_mean": 9.027221777421937,
+    "frag_size_median": 9.0,
+    "frag_size_min": 1,
+    "frag_size_max": 17,
+    "top1_freq": 0.00744121305555981,
+    "top10_cum": 0.02820105739075983,
+    "top100_cum": 0.07727426647131994,
+    "top1000_cum": 0.19962121792221185,
+    "frags_per_mol_mean": 2.355818260534924,
+    "frags_per_mol_median": 2.0,
+    "frags_per_mol_max": 6
+  },
+  "elapsed_s": 61.10654664039612
+}

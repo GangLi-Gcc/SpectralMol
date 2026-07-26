@@ -1,6 +1,6 @@
 """
 Molecular Generation Metrics
-Standard benchmark metrics for TKDE paper:
+Standard benchmark metrics:
 Validity, Uniqueness, Novelty, FCD, QED, LogP, SA, Tanimoto
 """
 
